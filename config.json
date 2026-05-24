@@ -1,0 +1,8 @@
+{
+    "name": "userhandler-service",
+    "version": "1.0.32",
+    "private": false,
+    "environment": "production",
+    "build_id": 978,
+    "allow_public_access": true
+}
